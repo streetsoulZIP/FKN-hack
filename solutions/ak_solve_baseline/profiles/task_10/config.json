@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "task_id": 10,
+  "materials_dir": "../../../../official/problems/10",
+  "model": "qwen/qwen3-coder-next:parasail",
+  "temperature": 0.4,
+  "shared_skills": [],
+  "max_model_calls": 30,
+  "turns_per_program": 12,
+  "max_tokens": 3072,
+  "program_timeout": 2.0,
+  "max_input_bytes": 131072
+}

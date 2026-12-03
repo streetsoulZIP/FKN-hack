@@ -1,0 +1,233 @@
+{
+  "batch_id": "ac89ec2d6eab459ebaee6e921916cc2a",
+  "scope": "local_only",
+  "status": "partial",
+  "model": "qwen/qwen3-coder-next:parasail",
+  "model_calls": 281,
+  "locally_confirmed_pairs": 20,
+  "program_statuses": {
+    "saved_locally": 20,
+    "turn_limit": 28,
+    "finished_without_candidate": 2
+  },
+  "skills_used_by_program": {
+    "core": 50,
+    "task-strategy": 50,
+    "gcd-coverage": 5,
+    "complexity": 2,
+    "graphs": 7,
+    "strings-and-parsing": 1,
+    "arithmetic": 6,
+    "card-arithmetic": 5,
+    "card-coverage": 5,
+    "dynamic-programming": 5,
+    "graph-validation": 2
+  },
+  "usage": {
+    "prompt_tokens": 1477683,
+    "completion_tokens": 55781,
+    "total_tokens": 1533464,
+    "cost_usd": 0.1846903380000001,
+    "usage_turns": 281
+  },
+  "verified_pairs": [
+    {
+      "pair": "1-1",
+      "status": "different",
+      "input_sha256": "5b9c20420b572432de3645ca24e78ec966e88f4a5ce5b38b602d62c98881f610",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "1-2",
+      "status": "different",
+      "input_sha256": "85bce07172ab80522bda0122e092fc32c2993048f6ca1ec6d6e08968a580d059",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "1-3",
+      "status": "different",
+      "input_sha256": "5b9c20420b572432de3645ca24e78ec966e88f4a5ce5b38b602d62c98881f610",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "1-4",
+      "status": "different",
+      "input_sha256": "4d01f59ac9eb671fcf7cce40b35f25e66dff9e0f3669b818a1c2bc85b33aeb88",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "1-5",
+      "status": "different",
+      "input_sha256": "144509c85c3cdf560222969b9e7ec9969483177540ae333bb84f1c1aa333ca44",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "2-1",
+      "status": "runtime_error",
+      "input_sha256": "ad0fadf63cc7cd779ce475e345bf4063565b63a3c2efef1eebc89790aaa6acba",
+      "skills": [
+        "core",
+        "gcd-coverage",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "2-2",
+      "status": "different",
+      "input_sha256": "607776af686f4115e963d58bd18f42f2eeb3f7a7be32a21660ae97951ff37872",
+      "skills": [
+        "core",
+        "gcd-coverage",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "2-3",
+      "status": "different",
+      "input_sha256": "84be55c2474e7d86342c683677e33627c95e23293d872f41f01c63c2c43dbba8",
+      "skills": [
+        "core",
+        "gcd-coverage",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "2-4",
+      "status": "different",
+      "input_sha256": "75657fe342578408ec042c7c1a99a22c99a6e6c121f4a99cc397082fa2cdc6a4",
+      "skills": [
+        "complexity",
+        "core",
+        "gcd-coverage",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "3-1",
+      "status": "different",
+      "input_sha256": "7d5d3a890749b41dc707a52b4ccc44c0f3fd7f5c0ecedc9fb85841c636431395",
+      "skills": [
+        "core",
+        "graphs",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "3-3",
+      "status": "different",
+      "input_sha256": "7d5d3a890749b41dc707a52b4ccc44c0f3fd7f5c0ecedc9fb85841c636431395",
+      "skills": [
+        "core",
+        "graphs",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "3-4",
+      "status": "different",
+      "input_sha256": "cc141679ce96c2016c8e8ca636ec795cc5c59c823c5018c7e3f67e020e0b6029",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "4-1",
+      "status": "different",
+      "input_sha256": "65d932ee733485f5c48deccc376a10485a456fae10d9ab1181258ec5c6e8b092",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "4-3",
+      "status": "different",
+      "input_sha256": "7133c3c9d5e265ef842dbe14d8f4a641112752f4a7f85ca52dcbacd11a73259f",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "5-1",
+      "status": "different",
+      "input_sha256": "aad872fdc4a991993bb1931a970f089ba59bdfe6f8765cb9a991406b30dbfb14",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "6-1",
+      "status": "different",
+      "input_sha256": "d08e3707b52c72c0e006cdf0db847f25222c7bb80ed05d2ff907315719e49726",
+      "skills": [
+        "arithmetic",
+        "card-arithmetic",
+        "card-coverage",
+        "core",
+        "dynamic-programming",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "6-2",
+      "status": "different",
+      "input_sha256": "e4138ed15b4213992afee695c18c06473e683262ddb2a8d7b90f0a12df630453",
+      "skills": [
+        "card-arithmetic",
+        "card-coverage",
+        "core",
+        "dynamic-programming",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "6-3",
+      "status": "different",
+      "input_sha256": "512e7a64f85fac0399e40831b034eb16ff9f007e40eca8f0d045c6cb4598c427",
+      "skills": [
+        "arithmetic",
+        "card-arithmetic",
+        "card-coverage",
+        "core",
+        "dynamic-programming",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "7-1",
+      "status": "different",
+      "input_sha256": "921fe4064850b87addb5d6e80fcc2145794262ccefdf2016c62a25474f8a68f8",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    },
+    {
+      "pair": "10-3",
+      "status": "different",
+      "input_sha256": "67b4b71c6e46e55c8ea14dfc1637694601ade2971ad18056a5e14c0ef38edffe",
+      "skills": [
+        "core",
+        "task-strategy"
+      ]
+    }
+  ]
+}

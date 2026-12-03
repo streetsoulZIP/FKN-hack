@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "contracts": [
+    {
+      "statement_sha256": "a29657f6dacb5d3a33e0d3cdc45bf3ebd2ea1e4c17375d4288c34a0f0afc50cb",
+      "adapter": 1
+    },
+    {
+      "statement_sha256": "92b77944172a90c6df1f66d722d87701148ce5be2aa2547ba0c1c0837d3eb317",
+      "adapter": 10
+    },
+    {
+      "statement_sha256": "0b6786afc24eba52caaf4cb1970e7133ef9731e1a25ed6a134c376ea7669a72a",
+      "adapter": 2
+    },
+    {
+      "statement_sha256": "fc74c187321bb4ebe91324e5f650bf33ccdbec73249db4f8e274c69e5d916396",
+      "adapter": 3
+    },
+    {
+      "statement_sha256": "4516173f6115730d9943110547894b76ed39b67169a07d46e36704842a328f11",
+      "adapter": 4
+    },
+    {
+      "statement_sha256": "1d4ea6ac4bd0dd10ae12e80413e56e6a79421ff725bb7316502305412915e81c",
+      "adapter": 5
+    },
+    {
+      "statement_sha256": "839bacea006efc303b4ebca9d9c09fa57e57d9182bd83e59a9a0c4894fdb5142",
+      "adapter": 6
+    },
+    {
+      "statement_sha256": "407c28e1120bdf51209fc2ed821aa1c3a0a5f3458999b40de63bb82b40133cfb",
+      "adapter": 7
+    },
+    {
+      "statement_sha256": "5945485e9df3258d5c97aef9327a3e80060e313297b5d578c28e34a42d198296",
+      "adapter": 8
+    },
+    {
+      "statement_sha256": "23b1a75f01a5f5d825094d316bcd6d153cf7d2675167880ecc35a391520c9eb7",
+      "adapter": 9
+    }
+  ]
+}

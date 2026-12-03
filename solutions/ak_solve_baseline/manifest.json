@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "scope": "local_only",
+  "model": "Qwen/Qwen3-Coder-Next",
+  "profiles": {
+    "1": {
+      "source": "experiment/task_1",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Пять локальных контртестов в одном запуске.",
+      "files": {
+        "address_tools.py": "4b079ac2d9d7938111126f91467c22ad2b9cd3ef8644814674210de326f293cf",
+        "config.json": "c8a5c6f0daad789876c67f782d8fd16f4edbd47a90636ba9b0ed3db97cc36fe1",
+        "prompt.md": "505f29412cab6e45be43b8875fb56960311ab6d7154549cd18ce8f34495c19aa",
+        "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
+        "skills/core/SKILL.md": "66fb263cf124afe4d1102f252d69c187d4ad10ebdb0f43a34c6457cd3c72dc86",
+        "skills/task-strategy/SKILL.md": "42ff8330acd3588900eaf79ecd2c6e34773617fb0fbdf038db4e3890a2737945"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "01839b0aee4cb36df508da40b060563f28301614e1e06742be17632b6162eeee",
+      "instructions_sha256": "5e7bd8766467a64647ad76f810489da0bef24289c218b22506c9e0f9bcfda4e6"
+    },
+    "2": {
+      "source": "experiment/task_2",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Четыре обычных контртеста; для 2-5 CPU на большом пробельном префиксе, допустимость файла на платформе неизвестна.",
+      "files": {
+        "config.json": "5fdc5ff95a00e27d8e497a9eb2b0a3adbbb5bcc1354a1ec9bda04109fcfa758d",
+        "gcd_tools.py": "c0a4b880b5e4809d6e5b4e01be3836d5d58767dbc2820395e7bb2ffc69aa7315",
+        "prompt.md": "587ca7a08b72bd2a13d1031e75d50abd2e0f1c96d38b758f62999c4edb15b17e",
+        "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
+        "skills/complexity/SKILL.md": "678cb901a5eb61a436c0c1960552cfae58ad57ece9c68d07a797547fea69b695",
+        "skills/core/SKILL.md": "e214e18b8af9db906c1ebef328272205435e2bf7fd266dd0594a1baab7b16537",
+        "skills/gcd-coverage/SKILL.md": "fb372744886fb9b6e06b8acac27f3bc620197a1bc780257fe5851c8ceee22992",
+        "skills/task-strategy/SKILL.md": "dab63e055ea72e17bbd5bd23376135394efd19ca5a833f01c890d662767b548d"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "59c45c23f096829b1419f80ff8f7d4146ed12f36ac97ddbdd829cc31007857e5",
+      "instructions_sha256": "c7f674ce050254553931b91a176de5c9e949aa8dff6543ad7270fcc625629675"
+    },
+    "3": {
+      "source": "experiment/task_3",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Подтверждены 3-1,3-3,3-5. CPU/хеш-инструменты и ограничение повторов требуют живой проверки после восстановления квоты.",
+      "files": {
+        "config.json": "99e8d2736db9b32b7c4f5f109ecd46e501b63806873e9ad39611061118444665",
+        "file_tools.py": "a63ffe0dc716876cc28e18d72547e3fbd984a6e8dd9cadc4a3cd489141450820",
+        "prompt.md": "4f6136da27cde3a7f0f7d1d2c52099c001ec0232fb3f93745b23e2bb2fb7998f",
+        "skills/core/SKILL.md": "faaec30cc98f7386a2875cf81972b9e914233b1fcb7c5cfbbc2d5008e3222a57",
+        "skills/graphs/SKILL.md": "3bafc5b58fc993affa2f9b70cf82fc3dae55d027b3db79abb2168ef431c9bf2f",
+        "skills/strings-and-parsing/SKILL.md": "eacb6b780755e3153829fc404a9ac94b28804ff89c232250f058f545ba41efa7",
+        "skills/task-strategy/SKILL.md": "3f72afb02a933a119d05e470c613617ebc733f206947a7f54c80644cc825cffd"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "7b529a75633eea6f7d6927ba7f85cb6ac3fbf7a180274be5aa30276dc802c355",
+      "instructions_sha256": "62d83f44da9c5e9da071830c837de835c2b450637dd8802831ec7d7e2b0e0f0c"
+    },
+    "4": {
+      "source": "experiment/task_4",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
+      "files": {
+        "config.json": "f74b06b21e6860e6c83dffa870fbdde33305661c4c21f213be96bd3812baf431",
+        "prompt.md": "ece9d49742626ada3eab977fceb16f9846dbebf70adb7fec1245595370f768b3",
+        "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
+        "skills/dynamic-programming/SKILL.md": "24607fa26dce30a7551dff7fb8e22521009810093472722a9bfe2ce8da66d892",
+        "skills/task-strategy/SKILL.md": "03ad80d7d2461d7fa1082575022247785283938ed8998127d38cbea71d6e524c"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "4acf59c98ab03b94b7af89d83333a6243e765bd7d9d0331e3b692efc42f3e01b",
+      "instructions_sha256": "c4cbd79a0d36801b680e7edf86030ad2d9661387c58eb8d7775e2db20dbcc253"
+    },
+    "5": {
+      "source": "experiment/task_5",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
+      "files": {
+        "config.json": "b01a9a64c67ae3ba9f1217b433acf5921ddb234e46ea381195e98acd10d93060",
+        "prompt.md": "07e83a262ef630979bd557d20b2d38e077d46f088aa077f7c67a89a926a6f7e3",
+        "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
+        "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
+        "skills/task-strategy/SKILL.md": "3a3db271ab080e5683959a89e610ea8e9277969114ea10efc5d217f43da27034"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "23eaec35de8bff703ac67ac2fc8ee2bc91f2a847a0e3e95c4b58331faf01d16f",
+      "instructions_sha256": "8f4d832a340af29a9be04e96b49613cc70ffe64187876ff2e185faaaed17b7f9"
+    },
+    "6": {
+      "source": "experiment/task_6",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Пять локальных контртестов в одном запуске.",
+      "files": {
+        "card_tools.py": "8daa89ac52e5f6f3bf09fbca6f4e16ad920f5720c1d3800e5a0b187448cde6a9",
+        "config.json": "6f7082bcd5642eb4690e97edbb5504c4b38efc84c906be15428e56e96b76084a",
+        "prompt.md": "5028dae1b634f8215e37330f47dc81f44a58f55c1cfc071dbcfdf17ebc5c9c4e",
+        "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
+        "skills/card-arithmetic/SKILL.md": "6566776b634bfc0b6e56f396e0531689ebb8521cdbeda6a14eff922776a9e04a",
+        "skills/card-coverage/SKILL.md": "e4d0719dbdd855372b6b69d445f29475146798f010445274e8317bdb6c4b34db",
+        "skills/core/SKILL.md": "4083222ebc3e148b7915aba94e44da3b7de1d7eabfe65a160f1b5c40ac162014",
+        "skills/dynamic-programming/SKILL.md": "24607fa26dce30a7551dff7fb8e22521009810093472722a9bfe2ce8da66d892",
+        "skills/task-strategy/SKILL.md": "04eaa360d7ce325b76b35bccbd000b604ca9dfc01ed3d73bcd53044d2d7d45ab"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "37971abae92d11062a984f511bfe687dab28fc9245ccdccd489edd198b32b698",
+      "instructions_sha256": "2347b05eeca49508306cf545a3724d36cf3d6f5a6101aa4140b6058c82ab7888"
+    },
+    "7": {
+      "source": "experiment/task_7",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
+      "files": {
+        "config.json": "eaf73328cdb476abaae442985f55c5b8268b4ca378a73a54632d6bc4a04c9ea3",
+        "prompt.md": "6efb45036b0465738dabd3525f8c9429c7da7840a5ca8e34174a56960ec84f40",
+        "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
+        "skills/graphs/SKILL.md": "3bafc5b58fc993affa2f9b70cf82fc3dae55d027b3db79abb2168ef431c9bf2f",
+        "skills/task-strategy/SKILL.md": "ebc539df8082cef582b55cb58bd82717c89f3b944069a64f0700187d78afbc1a"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "fb24aedfd042076db7e5f7837834bacb11f2b86f24d3be28d640be508865af10",
+      "instructions_sha256": "2be4241d2e8cbc6c9f1de9470299b813f354a3de9a4dbf5417a4f47da6c5aa6e"
+    },
+    "8": {
+      "source": "experiment/task_8",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
+      "files": {
+        "config.json": "b8c183eb51514a4049af79ef741907a58dc4271556a64362e31f96e7b1fa9a6d",
+        "prompt.md": "0752c04faf956eaa618d4494cab7d334ea763f1a9972c5fbbfbfdcd18824c2b4",
+        "skills/complexity/SKILL.md": "678cb901a5eb61a436c0c1960552cfae58ad57ece9c68d07a797547fea69b695",
+        "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
+        "skills/graph-validation/SKILL.md": "414894251862c46aaa05debea6057b252fcd5d27cdc11a7c9c3a300249928d65",
+        "skills/graphs/SKILL.md": "3bafc5b58fc993affa2f9b70cf82fc3dae55d027b3db79abb2168ef431c9bf2f",
+        "skills/task-strategy/SKILL.md": "302a9e04727dd691e16266f5fa5c1ea435d708abbb41fefcd8fe249fbb736be5"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "9ee8a22d34dfce0532c09c588b7b3b84d11467fa10aff1e628a1baa58b1c48e4",
+      "instructions_sha256": "99412d71431d67e6eaa9bb5264ae9461657fe273d40f34d0491fbd50aac7a03b"
+    },
+    "9": {
+      "source": "experiment/task_9",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
+      "files": {
+        "config.json": "6336d5153040394b2378beedc729bdf603d8c2a83e4200835d6ef1d1e4168950",
+        "prompt.md": "8c814d657e80d5fb11c9cd055d76063d4bf2a03ff2d9486ff21684934ab8d016",
+        "skills/arithmetic/SKILL.md": "77a3a8ab8b37465599a19435ced1e2003d79d483e4ddca97e9986b9e5c596ceb",
+        "skills/complexity/SKILL.md": "678cb901a5eb61a436c0c1960552cfae58ad57ece9c68d07a797547fea69b695",
+        "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
+        "skills/task-strategy/SKILL.md": "d8c7e60ac8dd89a6fcfc3cc9ae9545dabf315a1f964116d8236c1c1c654f99ef"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "0199fbc3404c4eefa24ccd38235f363a8df329f63527a117a760a1cd0ee9ce36",
+      "instructions_sha256": "cde037ea49682345e3987720bcfd5370578092099165a897c8c2b5e2e565ea2c"
+    },
+    "10": {
+      "source": "experiment/task_10",
+      "source_commit": "483d7e28f7427070b8d8320083f194394e20210f",
+      "validation": "Исходный профиль, автономная проверка всех пяти программ не подтверждена.",
+      "files": {
+        "config.json": "33863f72d4f58b1a899083ce2592d734d7cfcd372da7aaedb5267dbb46a36d0b",
+        "prompt.md": "aebcdf2ae6b61b34e20bd7173779ccb3398c37b4cc861979b8457f3e398656b1",
+        "skills/core/SKILL.md": "8a4d62b28ee8c068e63c4e25b5894b88528aecea3b870fedcaec80299b365e6b",
+        "skills/geometry/SKILL.md": "f90fc6a229d391e9e5ee3770c8abce549f5cfa77f7beac36e0e8d842701a4b79",
+        "skills/task-strategy/SKILL.md": "008d4488946f1a0fc1c8b80ba64b1a1552b75ec05c7edcfb55ac16710e00ac12"
+      },
+      "shared_catalog_frozen": true,
+      "catalog_sha256": "ee3e084bc5fa6cae42129649527b51e3ff01af7afe00a3e2cf8c9287da5985e2",
+      "instructions_sha256": "f7878aa9dfeaf5380ce4db4da5de79f52b4fbf3863ec627f75bcb1f178298f20"
+    }
+  }
+}
